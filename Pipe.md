@@ -13,6 +13,7 @@ pipes are two different types:
        6.percent pipe.
        7.currency pipe.
        8.async pipe.
+       9.slice pipe.
 
 # 2.custom pipes 👍 
        these are pipes created by us for specific data changes by customizing the pipe.
