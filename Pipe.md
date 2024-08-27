@@ -1,4 +1,8 @@
 Pipe are simple functions which are used to transform the data like strings, date, currency amounts etc.
+# Pipes Precedence
+The pipe operator has a higher precedence than the JavaScript ternary operator.
+
+You should always use parentheses to be sure Angular evaluates the expression as you intend.
 
 pipes are two different types:
 1.builtin types.
