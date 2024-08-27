@@ -1,0 +1,18 @@
+Pipe are simple functions which are used to transform the data like strings, date, currency amounts etc.
+
+pipes are two different types:
+1.builtin types.
+2.custom pipes.
+
+ # 1. built-in pipes:
+       1.Date Pipe
+       2.uppercase pipe
+       3.lowercase pipe.
+       4.decimal pipe.
+       5.json pipe.
+       6.percent pipe.
+       7.currency pipe.
+       8.async pipe.
+
+# 2.custom pipes 👍 
+       these are pipes created by us for specific data changes by customizing the pipe.
